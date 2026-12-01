@@ -6,7 +6,7 @@
 //! the language's plain line-comment token — or, for a language that has no line form at all, with
 //! its block pair (`/* ~keep */`). Which applies is not a matter of taste:
 //!
-//! - A Python docstring is a `string` node whose bytes *are* `__doc__` at runtime, so editing it
+//! - A Python docstring is a `docstring` node whose bytes *are* `__doc__` at runtime, so editing it
 //!   in-body changes what the program reports about itself.
 //! - [`CommentVisitor::redundant_keep_markers`](crate::ast::visitor::CommentVisitor::redundant_keep_markers)
 //!   strips a bare `~keep` back out of a *doc* comment whenever docs are being preserved, so an

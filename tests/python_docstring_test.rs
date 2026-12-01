@@ -18,7 +18,7 @@ remove_docs = true
 name = "Python"
 extensions = [".py"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 remove_docs = true
 "#;
 
@@ -96,7 +96,7 @@ remove_docs = true
 name = "Python"
 extensions = [".py"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 remove_docs = true
 "#;
 

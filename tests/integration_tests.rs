@@ -254,7 +254,7 @@ remove_docs = false
 name = "Python"
 extensions = [".py"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 preserve_patterns = ["mypy:", "type:"]
 remove_docs = true
 

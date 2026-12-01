@@ -64,7 +64,7 @@ pub struct PythonHandler;
 
 impl LanguageHandler for PythonHandler {
     fn is_documentation_comment(&self, node: &Node, parent: Option<Node>, _source: &str) -> Option<bool> {
-        if node.kind() != "string" {
+        if !matches!(node.kind(), "string" | "docstring") {
             return None;
         }
 

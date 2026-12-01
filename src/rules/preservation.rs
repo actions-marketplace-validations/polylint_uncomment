@@ -320,8 +320,7 @@ pub fn is_documentation_syntax(node_type: &str, content: &str) -> bool {
         "\"\"\"",
         "doc_comment",
         "documentation_comment",
-        "inner_doc_comment",
-        "outer_doc_comment",
+        "docstring",
     ];
 
     if doc_patterns.iter().any(|&pattern| node_type.contains(pattern)) {

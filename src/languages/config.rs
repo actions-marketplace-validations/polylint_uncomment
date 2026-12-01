@@ -243,7 +243,7 @@ impl LanguageConfig {
             "rust",
             vec!["rs"],
             vec!["line_comment", "block_comment"],
-            vec!["doc_comment", "inner_doc_comment", "outer_doc_comment"],
+            vec!["doc_comment", "line_outer_doc_comment", "block_outer_doc_comment"],
             "rust",
         )
         .with_comment_syntax(CommentSyntax::C_STYLE)
@@ -254,7 +254,7 @@ impl LanguageConfig {
             "python",
             vec!["py", "pyw", "pyi", "pyx", "pxd"],
             vec!["comment"],
-            vec!["string"],
+            vec!["docstring"],
             "python",
         )
         .with_comment_syntax(CommentSyntax::HASH)
@@ -712,8 +712,8 @@ mod tests {
         assert!(all_types.contains("line_comment"));
         assert!(all_types.contains("block_comment"));
         assert!(all_types.contains("doc_comment"));
-        assert!(all_types.contains("inner_doc_comment"));
-        assert!(all_types.contains("outer_doc_comment"));
+        assert!(all_types.contains("line_outer_doc_comment"));
+        assert!(all_types.contains("block_outer_doc_comment"));
     }
 
     #[test]

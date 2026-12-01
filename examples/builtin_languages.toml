@@ -13,7 +13,7 @@ traverse_git_repos = false
 name = "Rust"
 extensions = ["rs"]
 comment_nodes = ["line_comment", "block_comment"]
-doc_comment_nodes = ["doc_comment", "inner_doc_comment", "outer_doc_comment"]
+doc_comment_nodes = ["doc_comment", "line_outer_doc_comment", "block_outer_doc_comment"]
 preserve_patterns = ["unsafe", "SAFETY", "clippy::", "rustfmt::", "derive"]
 remove_docs = false
 
