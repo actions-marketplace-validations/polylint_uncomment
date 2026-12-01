@@ -6,6 +6,14 @@ This changelog is generated from git tags and commit history.
 
 ## [Unreleased]
 
+## [v3.12.2] - 2026-12-01
+
+### Changed
+
+- Upgrade dependencies: tree-sitter-language-pack 1.28, jsonschema 0.63, saphyr 0.4 and tar 8.
+- Python docstrings use the `docstring` node kind. A legacy `string` entry in a configuration still maps to it.
+- Rust doc-comment node kinds are renamed to match the upgraded grammar.
+
 ## [v3.12.1] - 2026-11-16
 
 ### Changed
