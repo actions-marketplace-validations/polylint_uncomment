@@ -236,7 +236,7 @@ impl LanguageRegistry {
                 extensions: config.extensions.clone(),
                 filenames: config.filenames.clone(),
                 comment_types: config.comment_nodes.clone(),
-                doc_comment_types: config.doc_comment_nodes.clone(),
+                doc_comment_types: doc_comment_types_for(&tslp_name, &config.doc_comment_nodes),
                 tslp_name,
                 comment_syntax,
             };
@@ -254,6 +254,25 @@ impl Default for LanguageRegistry {
     fn default() -> Self {
         Self::new()
     }
+}
+
+/// The doc-comment node kinds a declaration asks for, with the retired Python spelling mapped on.
+///
+/// The Python grammar used to model a docstring as a `string` node and now emits `docstring`.
+/// A configuration written for the old grammar (`doc_comment_nodes = ["string"]`) would otherwise
+/// match nothing and leave every docstring in place without a word, so it is read as `docstring`.
+fn doc_comment_types_for(tslp_name: &str, declared: &[String]) -> Vec<String> {
+    if tslp_name != "python" {
+        return declared.to_vec();
+    }
+    let mut mapped: Vec<String> = Vec::with_capacity(declared.len());
+    for kind in declared {
+        let kind = if kind == "string" { "docstring" } else { kind.as_str() };
+        if !mapped.iter().any(|existing| existing == kind) {
+            mapped.push(kind.to_string());
+        }
+    }
+    mapped
 }
 
 /// Report the declared languages [`LanguageRegistry::register_configured_languages`] could not add.
@@ -277,6 +296,21 @@ pub fn warn_languages_without_a_grammar(names: &[String]) {
 mod tests {
     use super::*;
     use std::path::PathBuf;
+
+    #[test]
+    fn a_legacy_string_doc_node_is_read_as_docstring_for_python() {
+        let declared = vec!["string".to_string(), "docstring".to_string()];
+        assert_eq!(
+            doc_comment_types_for("python", &declared),
+            vec!["docstring".to_string()]
+        );
+    }
+
+    #[test]
+    fn a_string_doc_node_is_kept_for_other_languages() {
+        let declared = vec!["string".to_string()];
+        assert_eq!(doc_comment_types_for("starlark", &declared), declared);
+    }
 
     #[test]
     fn test_registry_creation() {
