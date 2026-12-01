@@ -51,7 +51,7 @@ preserve_patterns = ["TODO", "FIXME"]
 name = "Python"
 extensions = ["py", "pyw", "pyi"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 preserve_patterns = ["mypy:", "type:", "noqa:", "pragma:", "pylint:"]
 remove_docs = true
 

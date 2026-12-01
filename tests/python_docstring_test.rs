@@ -18,7 +18,7 @@ remove_docs = true
 name = "Python"
 extensions = [".py"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 remove_docs = true
 "#;
 
@@ -83,6 +83,44 @@ def func_no_docstring():
     assert!(!result_content.contains("# Regular comment"));
 }
 
+/// A configuration written for the old grammar listed `string` as the Python doc node.
+#[test]
+fn test_legacy_string_doc_node_still_removes_python_docstrings() {
+    let temp_dir = TempDir::new().unwrap();
+    let root = temp_dir.path();
+
+    let config_content = r#"
+[global]
+remove_docs = true
+
+[languages.python]
+name = "Python"
+extensions = [".py"]
+comment_nodes = ["comment"]
+doc_comment_nodes = ["string"]
+remove_docs = true
+"#;
+    fs::write(root.join(".uncomment.toml"), config_content).unwrap();
+
+    let py_file = root.join("legacy.py");
+    fs::write(
+        &py_file,
+        "def f():\n    \"\"\"Legacy docstring\"\"\"\n    x = \"Kept string\"\n    return x\n",
+    )
+    .unwrap();
+
+    let output = Command::new(get_binary_path())
+        .current_dir(root)
+        .args(["legacy.py"])
+        .output()
+        .unwrap();
+    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
+
+    let result = fs::read_to_string(&py_file).unwrap();
+    assert!(!result.contains("Legacy docstring"));
+    assert!(result.contains("Kept string"));
+}
+
 #[test]
 fn test_python_docstring_vs_regular_strings() {
     let temp_dir = TempDir::new().unwrap();
@@ -96,7 +134,7 @@ remove_docs = true
 name = "Python"
 extensions = [".py"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 remove_docs = true
 "#;
 
