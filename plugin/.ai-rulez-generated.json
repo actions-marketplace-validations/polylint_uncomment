@@ -1,17 +1,17 @@
 {
   "schema_version": "v1",
-  "source_hash": "blake3:319cc914b733b217feafd67b72140d1ad7515620247cb32297875ea213591052",
+  "source_hash": "blake3:46b07e823b1cbe40bc5f72e526f4791be72373fe26c0678ceb84605506ee40e5",
   "outputs": {
     ".claude-plugin/plugin.json": {
-      "content_hash": "blake3:2f6f67dbe7c8698a29579ee3877971af7efca4adbd32bb3020a745c093975410",
+      "content_hash": "blake3:42100e44b5e14bff1e63c8d9f57a5d5f2017034bb50d427a005a4891b3780ef6",
       "mode": "0644"
     },
     ".codex-plugin/plugin.json": {
-      "content_hash": "blake3:8c7dc4a806860c423b225584b9c1cf9d7dd24a750fe29176e14fceecd0e888a1",
+      "content_hash": "blake3:a111b67455bb9930137f501e1cff785801b4e14b193d8f8e81ca23b7d4c50856",
       "mode": "0644"
     },
     ".cursor-plugin/plugin.json": {
-      "content_hash": "blake3:d4a4f004fb3006bd7d43a5dc0d5525bc49d6900e246cc7547e15bf50b6e10df4",
+      "content_hash": "blake3:2caaa4c87501c44f9aa3a18123c4c5d3c8ddc53622110dfdb16ae1ca1ff6018e",
       "mode": "0644"
     },
     ".cursor-plugin/skills/uncomment/SKILL.md": {
@@ -31,15 +31,15 @@
       "mode": "0644"
     },
     ".factory-plugin/plugin.json": {
-      "content_hash": "blake3:078307b681b5d4ba1b138078e3b568aed3cbbd6d577ec198077dad3430177cae",
+      "content_hash": "blake3:8a648585685dc5d5b4215e969231fde96b3d06fff9a4dae54823c137723fc7d2",
       "mode": "0644"
     },
     ".hermes/package/pyproject.toml": {
-      "content_hash": "blake3:7fcc84b588a867bab114bdb85cb8be9f7e54170dff18e5e4f5d724a15ce36d4f",
+      "content_hash": "blake3:1acd24c7c3629f86e9bcbfe881ee562779eb57137303a346102e482786f3d792",
       "mode": "0644"
     },
     ".hermes/package/src/uncomment_hermes_plugin/__init__.py": {
-      "content_hash": "blake3:41f5d690baad1f536a16b9994a59e27ddf91d4497c5e95efae71c3455570a983",
+      "content_hash": "blake3:60f06bfecf10cd4a341ef52e012546f75516312d04460d64b40b9849a96a0181",
       "mode": "0644"
     },
     ".hermes/package/src/uncomment_hermes_plugin/hermes.py": {
@@ -47,7 +47,7 @@
       "mode": "0644"
     },
     ".hermes/package/src/uncomment_hermes_plugin/plugin.yaml": {
-      "content_hash": "blake3:3a0fd5899e38d886dc12d30fe5e180b0bef8db7fa6c0fa97a39f2b8bbc1c23a6",
+      "content_hash": "blake3:86699dc0e604f6550d8d621cd44ce6beefdc4589eb930dddc79a04787d27ad5a",
       "mode": "0644"
     },
     ".hermes/package/src/uncomment_hermes_plugin/skills/uncomment/SKILL.md": {
@@ -67,7 +67,7 @@
       "mode": "0644"
     },
     ".hermes/plugins/uncomment/__init__.py": {
-      "content_hash": "blake3:41f5d690baad1f536a16b9994a59e27ddf91d4497c5e95efae71c3455570a983",
+      "content_hash": "blake3:60f06bfecf10cd4a341ef52e012546f75516312d04460d64b40b9849a96a0181",
       "mode": "0644"
     },
     ".hermes/plugins/uncomment/hermes.py": {
@@ -75,7 +75,7 @@
       "mode": "0644"
     },
     ".hermes/plugins/uncomment/plugin.yaml": {
-      "content_hash": "blake3:3a0fd5899e38d886dc12d30fe5e180b0bef8db7fa6c0fa97a39f2b8bbc1c23a6",
+      "content_hash": "blake3:86699dc0e604f6550d8d621cd44ce6beefdc4589eb930dddc79a04787d27ad5a",
       "mode": "0644"
     },
     ".hermes/plugins/uncomment/skills/uncomment/SKILL.md": {
@@ -139,19 +139,19 @@
       "mode": "0644"
     },
     "gemini-extension.json": {
-      "content_hash": "blake3:17a06148ba4edf4372df01f39b6399632de6bfe20a3fe9db1606cc5061a1e61d",
+      "content_hash": "blake3:622422276c4d4b3ae00d0279d95592b7281c54244d1127a27c160a5762241f0d",
       "mode": "0644"
     },
     "kimi.plugin.json": {
-      "content_hash": "blake3:ec301924578a5b8d266012a861c9cb84477f6ccdc615b15c3db4ea53a14797ad",
+      "content_hash": "blake3:13b61a2b41dcb805f445ee20cd9360e0b6aaf06322267cad3937fcd3bc7485ff",
       "mode": "0644"
     },
     "package.json": {
-      "content_hash": "blake3:7d9f3d71463c029f40253de32372870835c0b978374a8bf678c4c3ac5bbd4a7f",
+      "content_hash": "blake3:6b4c6b8eeede0b98127d77397129234b07209ee1666dba9501b34593550ce8fb",
       "mode": "0644"
     },
     "plugin.json": {
-      "content_hash": "blake3:aa53c2a637ec684f77abd2e707db61f389746c1340b81636e1554af2e76dce28",
+      "content_hash": "blake3:e20fa3fc60efd6f5d3b937550d41f7edb1a856963519f5a32c9306c8e44cab25",
       "mode": "0644"
     },
     "skills/uncomment/SKILL.md": {

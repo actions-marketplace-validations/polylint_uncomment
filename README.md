@@ -537,7 +537,7 @@ respect_gitignore = true
 name = "Python"
 extensions = ["py", "pyw", "pyi"]
 comment_nodes = ["comment"]
-doc_comment_nodes = ["string"]
+doc_comment_nodes = ["docstring"]
 preserve_patterns = ["noqa", "type:", "pragma:", "pylint:"]
 
 [patterns."tests/**/*.py"]
