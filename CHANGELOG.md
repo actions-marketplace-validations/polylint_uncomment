@@ -6,6 +6,13 @@ This changelog is generated from git tags and commit history.
 
 ## [Unreleased]
 
+## [v3.12.3] - 2026-12-21
+
+### Changed
+
+- Upgrade dependencies: tree-sitter 0.27.3, tree-sitter-language-pack 1.29, jsonschema 0.67, walkdir 3.1, libc 0.2.192 and the
+  rest of the lockfile. tree-sitter-language-pack stays on 1.x: 2.x downloads grammars at runtime.
+
 ## [v3.12.2] - 2026-12-01
 
 ### Changed

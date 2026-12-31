@@ -1,10 +1,13 @@
 {
   "name": "uncomment",
   "description": "Inventory, preserve and remove source comments with AST parsing. Skills only; install the Uncomment CLI separately.",
-  "version": "3.12.2",
+  "version": "3.12.3",
   "author": {
-    "name": "Goldziher"
+    "name": "Na'aman Hirschfeld",
+    "email": "nhirschfeld@gmail.com",
+    "url": "https://github.com/Goldziher"
   },
+  "homepage": "https://github.com/polylint/uncomment",
   "repository": "https://github.com/polylint/uncomment",
   "license": "MIT",
   "keywords": [

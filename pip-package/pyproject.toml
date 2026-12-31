@@ -1,11 +1,11 @@
 [build-system]
-requires = ["hatchling>=1.27"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
 name = "uncomment"
-version = "3.12.2"
-description = "A fast Rust-based CLI tool for removing comments from source code"
+version = "3.12.3"
+description = "Fast, AST-accurate comment removal and tag-comment linting for 300+ languages, built on tree-sitter"
 readme = "README.md"
 license = "MIT"
 authors = [
